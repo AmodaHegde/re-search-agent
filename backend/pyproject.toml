@@ -8,6 +8,7 @@ dependencies = [
     "fastapi[standard]>=0.165.2",
     "firecrawl-py>=4.60.0",
     "httpx>=0.29.0",
+    "langchain-aws>=1.10.2",
     "langchain-core>=1.9.2",
     "langchain-google-genai>=4.6.0",
     "langgraph>=1.2.25",

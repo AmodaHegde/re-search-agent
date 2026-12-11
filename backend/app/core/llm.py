@@ -1,21 +1,31 @@
 from langchain_core.language_models.chat_models import BaseChatModel
-from langchain_google_genai import ChatGoogleGenerativeAI
 
 from app.core.config import settings
 
 
-def get_llm(model_name: str, temperature: float = 0.0) -> BaseChatModel:
+def get_llm(model_name: str) -> BaseChatModel:
     if model_name.startswith("gemini"):
+        from langchain_google_genai import ChatGoogleGenerativeAI
+
         return ChatGoogleGenerativeAI(
             model=model_name,
-            api_key=settings.google_api_key
+            api_key=settings.google_api_key,
         )
-    raise ValueError(f"Unsupported model prefix: {model_name}")
+    if "." in model_name:
+        from langchain_aws import ChatBedrockConverse
+
+        return ChatBedrockConverse(
+                    model=model_name,
+                    region_name=settings.aws_region,
+                    aws_access_key_id=settings.aws_access_key_id,
+                    aws_secret_access_key=settings.aws_secret_access_key,
+                )
+    raise ValueError(f"Unsupported model: {model_name}")
 
 
 def get_worker_llm() -> BaseChatModel:
-    return get_llm(settings.worker_model, temperature=0.0)
+    return get_llm(settings.worker_model)
 
 
 def get_synthesizer_llm() -> BaseChatModel:
-    return get_llm(settings.synthesizer_model, temperature=0.1)
+    return get_llm(settings.synthesizer_model)

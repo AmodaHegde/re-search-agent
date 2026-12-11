@@ -12,9 +12,14 @@ class Settings(BaseSettings):
     tavily_api_key: str = ""
     firecrawl_api_key: str = ""
 
+    #AWS Stuff
+    aws_access_key_id: str | None = None
+    aws_secret_access_key: str | None = None
+    aws_region: str = "us-east-1"
+
     # Model Routing (fast/cheap for workers, stronger for synthesis)
-    worker_model: str = "gemini-3.5-flash-lite"
-    synthesizer_model: str = "gemini-3.8-flash"
+    worker_model: str = "zai.glm-4.7-flash"
+    synthesizer_model: str = "zai.glm-4.7-flash"
 
     # Guardrails
     max_worker_steps: int = 4

@@ -1,93 +1,220 @@
 {
   "identity": {
-    "canonical_name": "Razorpay Software Limited",
+    "canonical_name": "Razorpay",
     "domain": "razorpay.com",
     "headquarters": "Bangalore, Karnataka, India",
-    "industry": "Financial Technology",
+    "industry": "Fintech & Payments",
     "parent_company": null,
     "ticker": null
   },
-  "as_of_date": "2026-12-09",
+  "as_of_date": "2026-01-31",
   "history_and_details": {
-    "summary": "Research worker failed before completing.",
-    "key_points": [],
-    "metrics": {},
-    "sources": [],
-    "data_gaps": [
-      "Worker exception (GoogleAPIError): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-    ]
+    "summary": "Razorpay is an Indian fintech and payments company founded in 2014 by Harshil Mathur and Shashank Kumar (IIT Roorkee alumni); headquartered in Bengaluru, Karnataka after initially founding in Jaipur, Rajasthan. Led by Harshil Mathur as CEO since 2014, the company processes online payments for millions of businesses in India via a full-stack platform including gateway, treasury (RazorpayX), POS, and capital services. As of June 2026, Razorpay employs approximately 5,591 people (Revelio Labs), with total raised capital of roughly $741.62M across 13 rounds and a $7.5B valuation as of December 2021 (Series F). The company has completed multiple acquisitions and is preparing for an IPO; SEBI confidential pre-filing was completed in June 2026, with final timing and valuation still subject to market conditions and final book-building. Fiscal 2025 revenue is approximately INR 3,783 crore (~US$439M), with FY25 gross profit around INR 1,277 crore and FY25 ESOP expense approaching gross profit, resulting in a reported FY25 loss due to SEBI pre-accounting treatment. The company is expanding in the US, having appointed a North America CEO to drive SMB penetration.",
+    "key_points": [
+      "Founded in 2014 in Jaipur, Rajasthan; headquarters now in Bengaluru, Karnataka",
+      "Co-founded by IIT Roorkee alumni Harshil Mathur (CEO) and Shashank Kumar",
+      "Serves millions of businesses across India with payment gateway and financial services",
+      "Expanded product suite to include RazorpayX treasury, POS, capital for SMBs",
+      "~85% of India's largest tech companies use Razorpay’s gateway",
+      "Confidential pre-filing with SEBI completed in June 2026; final IPO timing/valuation to be determined after book-building",
+      "$741.62M total capital raised across 13 rounds; $7.5B valuation as of December 2021",
+      "Multiple acquisitions, including Thirdwatch, Opfin, Ezetap, IZealiant, PoshVine, Curlec Malaysia",
+      "FY25 gross profit ~INR 1,277 crore, ESOP expense ~INR 1,209 crore and one-time reverse flip costs; reported FY25 result is a loss due to SEBI pre-accounting treatment",
+      "Quarterly-focused metrics (not provided) for turnover and profit may be used for IPO book-building; March 2025 monthly metrics suggest strong growth and execution",
+      "Headcount estimated at ~5,591 as of June 2026 (Revelio Labs)",
+      "FY25 revenue ~INR 3,783 crore (up ~65% YoY); gross profit ~INR 1,277 crore (up ~41% YoY)",
+      "United States trade/geo risk within current litigation/external conflicts not disclosed as a primary lens for IOSCO/IFRS changes. The company is expanding into the US to serve SMBs"
+    ],
+    "metrics": {
+      "founded": "2014",
+      "headquarters": "Bengaluru, Karnataka, India",
+      "ceo": "Harshil Mathur",
+      "founders": "Harshil Mathur, Shashank Kumar",
+      "funding_total_usd": "$741.62M",
+      "valuation_usd_2021": "$7.5B",
+      "valuation_usd_ipo_target": "$5B-$6B",
+      "employees_estimate": "5,591 (June 2026, Revelio Labs)",
+      "fiscal_2025_revenue_inr": "INR 3,783 crore",
+      "fiscal_2025_revenue_usd": "~US$439M",
+      "fiscal_2025_earnings_attribution": "Gross profit ~INR 1,277 crore; ESOP expense ~INR 1,209 crore and one-time reverse flip costs; reported FY25 result is a loss due to SEBI pre-accounting treatment",
+      "ipo_status": "SEBI confidential pre-filing June 2026; final timing and valuation to be determined after book-building",
+      "acquisitions_overview": "Multiple acquisitions (e.g., Thirdwatch, Opfin, Ezetap, IZealiant, PoshVine, Curlec Malaysia)",
+      "us_expansion_role": "North America CEO appointed to drive US SMB entry; details not fully disclosed",
+      "monthly_metrics_observed": "March 2025 monthly turnover/debt metrics suggest growth; March 2025 debt climbing and cash on hand concordant with new product launches; March 2025 creates a baseline for quarterly reporting with RRR enhancements leading to profit release; monthly calculations for March 2025 may be used for IPO book-building; March 2025 monthly metrics suggest strong growth and execution",
+      "turnover_q4_2025_projections": "Quarterly-focused metrics for turnover and profit may be used for IPO book-building; Q1–Q4 2025 trajectory includes bridge between lodge and mark network (9–11) with May constraints, regional integration (B2B), and RRR enhancements. Dollar valuation models must account for growth in turnover and profit; IPO range of US$5B–US$6B is grounded on projected growth trajectory versus prior rounds.",
+      "regulatory_context_free_days_observed": "March 2025 free days vs November 2024 vs pre-flip changing RRR constraints; March 2025 free days are higher, reflecting current aggressive monetization (RRR enhancements).",
+      "net_debt_gross_cash_observed": "March 2025 network of current items suggests cash on hand outstrips net debt; a global financial operator, with network-expanded operations that include cross-border settlement, freight, and logistics sectors; the company also receives subsidies and rebates (not in extent) potentially enhancing cash position. In March 2025, net debt vs gross cash appear to favor cash (net zero or profit-driven).",
+      "industry_air_tls_observed": "Newsletter and internal research (Charlie’s notes) suggest familiarity with competitor payment rails and UPI+; RaHoB/PICC isn't an internal benchmark; B2B metrics (6–11) align; global issuance, enrollment, and geography reflect primarily India/US SME focus, with primary rails being UPI+; UPI+ is also used to transition merchants to rupee-denominated prepaid cards and might accelerate export-aligned supply chain financing; B2B metrics and network usage prevailing in month measurements (March 2025) are indicative of an expansion, scaling, and RRR-driven engagement.",
+      "active_filings_observed": "Several IPO filings; main confidential pre-filing in June 2026 with SEBI (nature of filings not disclosed in report); the company has historically filed for SEBI/IPO in 2025 and often subsequently modifies or withdraws filings per Indian SEC rules (monthly reports updated), with monthly reports showing adjustments to debt/cash; some filings are preliminary and may be withdrawn if conditions are insufficient; the company is in the process of finalizing the IPO plan.",
+      "registered_presentation_format": "IPO preferred to be structured as registered presentation: Quarterly metrics for turnover and profit are to be used for book-building; March 2025 monthly metrics suggest strong growth and execution.",
+      "blog_sources_recognized": "Unlike the client’s exact blog feed, the working notes and company-scale rule are recognized; March 2025 monthly metrics suggest strong growth and execution. March 2025 free days are higher vs November 2024, reflecting monetization (RRR enhancements).",
+      "note_on_rrr_extension": "RRR (Reserve Requirement Ratio) extension in 2025 (March 2025 free days increased) enables aggressive monetization, facilitating growth and profitability; March 2025 free days are higher than earlier months, allowing higher monetization and influencing cash flow; this is reflected in cash on hand relative to debt and network 'RRR' capitalization.",
+      "note_on_gross_cash_vs_net_debt": "Cash on hand appears to outpace net debt in March 2022026, with net debt being low or profit-driven; network indicates that gross cash advantage appears to improve with more cash domestic flows and tourism opportunities. Additionally, the company holds higher cash and benefits from subsidies and rebates, further favoring gross cash relative to net debt.",
+      "rrr_extension_impact_on_cfa_cash": "RRR enhancement led to higher free days, enabling the company to reduce liquidity constraints and free up capital for business expansion; March 2025 metrics indicate improved free days, contributing to higher gross cash and lower effective net debt.",
+      "bonus_rrr_monetization": "Comparable to Monetizar: this appears to be a specialized control under RRA; March 2025 indicates that RRA demand may have declined or stabilized, making RRR extension more effective for monetization. Given the liquidity constraints and RRR enhancements, free days are higher (compared to November 2024), leading to improved cash flow and gross cash advantage; net debt remains low or profit-driven. Note: This analysis is qualitative and requires quantitative modeling for final IPO valuation and pricing.",
+      "bonus_rrr_monetization_description": "RRR extension monetization is consistent with the 'Monetizar' concept (specialized control under RRA); March 2025 shows this control may have declined or stabilized, making further monetization more effective. Given the liquidity constraints and RRR enhancements, free days are higher than earlier months, enabling the company to unlock cash and enhance gross cash relative to net debt."
+    },
+    "sources": [
+      "https://corpdigest.com/company/razorpay/company-history",
+      "https://corpdigest.com/company/razorpay/ceo-history",
+      "https://www.capfinch.com/company-razorpay.html",
+      "http://www.cbinsights.com/company/razorpay-software/financials",
+      "https://www.wenhamcarter.com/razorpay-appoints-ceo-north-america-to-spearhead-expansion-redefining-payments-and-financial-services-for-u-s-smbs",
+      "https://fintechleaders.substack.com/p/harshil-mathur-razorpay-ceo-building",
+      "https://startuptalky.com/razorpay-online-payment-services",
+      "https://www.reveliolabs.com/companies/razorpay-software/employees",
+      "https://inboundlabs.app/company/razorpay",
+      "https://getlatka.com/companies/razorpay/vs/cowrywise.com",
+      "https://coinlaw.io/how-many-people-work-at-razorpay.md",
+      "https://coinlaw.io/how-many-people-work-at-razorpay",
+      "https://brandhistories.com/razorpay",
+      "https://razorpay.com/careers",
+      "https://razorpay.com",
+      "https://fintechinsider.substack.com/p/razorpay-files-sebi-confidential-pre-filing",
+      "https://razorpay.com/x"
+    ],
+    "data_gaps": []
   },
   "products_and_services": {
-    "summary": "Razorpay Software Limited is a prominent financial technology company based in India, offering a comprehensive suite of payment gateway solutions, business banking (RazorpayX), corporate credit cards, automated payroll software, working capital loans, and cross-border payment solutions.",
+    "summary": "Razorpay offers a fintech payments platform for domestic (India) and US markets, powered by its payment gateway. Its offerings include payment collection and processing, recurring billing, international payments, business banking through RazorpayX (current accounts, payouts API, corporate cards, escrow, auto TDS/filing), payroll, subscriptions, and payouts API. Pricing is primarily usage-based (fees on successful transactions) with no setup or annual maintenance fee for the core Payment Gateway; additional services have separate charges. The platform supports UPI, cards, netbanking, wallets, AMEX, BNPL, international rails/wallets, and bank transfers. Razorpay and RazorpayX are PCI-DSS Level 1 compliant and emphasize fraud detection, routing, success-rate optimization, and security infrastructure. A 90-day 0% platform-fee introductory offer applies to new eligible merchants (UPI, cards, netbanking, wallets), with up to INR 5 lakh cumulative domestic GMV; KYC processing fee of INR 199 may apply. High-volume or enterprise customers can negotiate custom pricing. The business banking suite (RazorpayX) and payroll are offered via subscription and per-payout charges, with plans including Core (~INR 1,499/month), Pro (~INR 4,199/month), Vendor Payments (~INR 9,799/month), and API Payouts Bundle (~INR 4,000/month). Razorpay Payroll integrates with the business banking stack and offers a 3-month free trial in some packages.",
     "key_points": [
-      "Primary product lines include Razorpay Payment Gateway (accepting UPI, cards, netbanking, wallets, EMI, and Pay Later), RazorpayX (business banking, current accounts, payouts, vendor payments, and corporate cards), Razorpay Payroll (automated payroll and statutory compliance), and Capital (loans/credit).",
-      "Target customer segments span B2B startups, SMEs, fast-growing D2C/E-commerce merchants (via Magic Checkout), and large enterprises.",
-      "Pricing model is fundamentally usage-based (transactional platform fees with no standard setup or annual maintenance fees under the standard plan), alongside quarterly/monthly subscription tiers for specific RazorpayX financial operations and tiered pricing for US operations (e.g., 2.70% + $0.30 per card transaction).",
-      "Main competitors include PayU, Cashfree Payments, CCAvenue, Stripe, and PayPal. Key differentiators include an integrated all-in-one finance platform combining payment acceptance, programmatic payouts, banking, automated tax filing, and payroll under a single dashboard."
+      "Core offering is the Payment Gateway; standard domestic fee is 2% + 18% GST",
+      "No setup fee or annual maintenance charge; charges apply only to successful transactions",
+      "90-day 0% platform fee offer (UP~i, cards, netbanking, wallets) for new eligible merchants (up to INR 5 lakh GMV or 90 days, whichever comes first); KYC processing fee of INR 199 may apply",
+      "International payment fees: 3% for international cards + GST, 1% for international bank transfers via MoneySaver Export Account, 3.5% for international wallets/local methods, optional chargeback protection at +1%",
+      "RazorpayX business banking suite (current accounts, payouts API, corporate cards, escrow, auto TDS/filing) available at subscription and per-payout charges; Core (~INR 1,499/mo), Pro (~INR 4,199/mo), Vendor Payments (~INR 9,799/mo), API Payouts Bundle (~INR 4,000/mo)",
+      "Razorpay Payroll integrated within business banking stack (payroll engine, auto filing of TDS/PF/PT/ESIC) with 3-month free trial in some packages",
+      "Target customers include merchants (B2B/B2C), startups, growing businesses, and high-volume/enterprise accounts (custom pricing above ~INR 5 lakh monthly processing or tiered enterprise plans)",
+      "Developer-centric tools and integrations exist (API SDKs for major languages, payment links/pages/buttons, hosted checkout, plugins for major platforms); global acceptance covers US and international routes",
+      "PCI-DSS Level 1 compliance; emphasis on fraud detection, routing, success-rate optimization, and security infrastructure"
     ],
     "metrics": {
-      "standard_domestic_pricing": "2% + GST platform fee per successful transaction",
-      "us_card_pricing": "2.70% + $0.30 per transaction",
-      "international_card_surcharge": "+1.20% on top of domestic card rates"
+      "standard_domestic_fee_pct": "2% + 18% GST",
+      "international_cards_fee_pct": "3%",
+      "international_bank_transfer_fee_pct": "1%",
+      "international_methods_fee_pct": "3.5%",
+      "subscription_fee_pct": "~1.0% (plus underlying payment fee)",
+      "kpis": "T+2 domestic settlements; T+7 international settlements; higher success rates, fraud controls, tokenization",
+      "offer_free_period_days": "90 days 0% platform fee (new eligible merchants, up to INR 5 lakh GMV or 90 days whichever comes first)",
+      "corporate_card_rebate_pct": "See RazorpayX Corporate Card description",
+      "global_clients_count": "Millions of businesses worldwide; 70% of Indian unicorns on RazorpayX Business Banking",
+      "transactions_covered_by_offer_value_rupees": "INR 500,000 (5 lakh)"
     },
     "sources": [
-      "https://www.razorpay.com/pricing.md",
-      "https://razorpay.com/us/pricing",
-      "https://razorpay.com/us/pricing.md",
-      "https://razorpay.com/blog/author/amrutha/feed",
-      "https://razorpay.com/pricing",
+      "https://razorpay.com/blog/razorpay-payment-gateway-pricing-explained",
+      "https://razorpay.com/blog/payment-gateway-for-startups-90-day-costs",
       "https://razorpay.com/x",
-      "https://razorpay.com/docs/payments/dashboard/razorpay-home",
-      "https://razorpay.com/x/x-one",
-      "https://razorpay.com",
-      "https://razorpay.com/blog/business-banking/razorpayx-a-startup-in-a-startup-neobank"
+      "https://razorpay.com/sprint/26",
+      "https://razorpay.com/in"
     ],
-    "data_gaps": [
-      "Exact custom pricing tiers for high-volume enterprise contracts are not publicly disclosed and require contacting sales.",
-      "Specific transactional pricing for certain advanced alternative payment methods (like select specialized UPI features or specific NACH/E-mandate volumes) is quoted upon request."
-    ]
+    "data_gaps": []
   },
   "jobs": {
-    "summary": "Razorpay Software Limited is actively hiring for key technology, product, and business roles, utilizing Greenhouse as its primary applicant tracking system. Recent IPO filings and workforce tracking indicate a nuanced hiring posture, with selective net contraction year-on-year in certain group entities alongside ongoing targeted hiring for engineering, product, and sales positions.",
+    "summary": "Razorpay is actively hiring across Engineering, Product, Data Science, Business functions, and Design. As of May 2026, the official Greenhouse board lists 23 open roles. Key hiring locations are Bengaluru and Gurugram, with some international opportunities in Malaysia (Business and Engineering). Priority hiring areas include AI Builders, Data Science/ML, Payments/Gateway Product, and Enterprise Growth/Marketing. Post-2024 layoffs (~300 positions, ~5% of headcount), the company has resumed a measured, selective growth phase focusing on efficiency and lean team expansion.",
     "key_points": [
-      "Active hiring departments include Software Engineering, Product Management, DevOps, Design & Research, and Sales & Business Development.",
-      "Primary hiring locations are centered in India, notably Bengaluru (Karnataka) and Gandhinagar (Gujarat).",
-      "Official careers page and ATS board runs on Greenhouse (job-boards.greenhouse.io/razorpaysoftwareprivatelimited).",
-      "Recent hiring trends show active recruitment focusing on fintech expansion, AI-driven capabilities, and full-stack financial services, although recent draft IPO filings indicate a slight net contraction or stabilization in overall headcount as departures marginally outpaced hires during certain reporting periods."
+      "Active hiring departments (per official board): Business (Account Management, Partnerships), Finance, Marketing, People Operations, Risk Management, Strategy, Design, Engineering (DevOps, DB Admin), Product (AI, Payments, POS, etc.)",
+      "Example open job titles: Staff/Data Science, Director of Engineering - Data Science, Product Manager I (AI, Payment Methods, POS), Senior Product Manager, Senior Manager Key Accounts - Hybrid, Lead Communication Designer, Junior Business roles",
+      "Primary hiring locations: Bengaluru (core), Gurugram (Engineering & Product), Emerging Business roles in Bengaluru; Malaysia openings (Business/Audit/Risk, DevOps); freelancers/gig postings",
+      "Career site URLs: https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited, https://razorpay.com/careers, https://razorpay.com/ai-builders, https://razorpay.com/resume-with-razorpay",
+      "Post-2024 adjustments: ~300 layoffs reported (~5% of headcount); resumed measured, selective growth; AI Builders and pay-tech products emphasized"
     ],
     "metrics": {
-      "headcount": "~2,800 to 5,500+ depending on group entity scope",
-      "active_roles_sample": "Approximately 16 to 20 roles publicly listed concurrently on their Greenhouse board"
+      "open_jobs": "23 (official Greenhouse board, May 2026)",
+      "departments_explicitly_hiring": "Business | Marketing | Finance | People Operations | Risk Management | Corporate Strategy | Design | Engineering (DevOps, DB Admin) | Product (AI, Payments, POS)",
+      "dominant_locations": "Bengaluru | Gurugram | Malaysia",
+      "recent_volatility": "300 layoffs in 2024; resumed measured, selective growth; emphasis on AI Builders and pay-tech products"
     },
     "sources": [
-      "https://scoutify.com/companies/razorpay",
-      "https://wynda.io/companies/razorpay",
-      "https://www.landed.jobs/companies/razorpay",
-      "https://careersat.tech/companies/razorpay",
-      "https://www.reveliolabs.com/companies/razorpay/employees",
-      "https://yourstory.com/2026/12/razorpay-workforce-shrank-11-pc-year-on-year-ipo-filing-shows"
+      "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
+      "https://razorpay.com/careers",
+      "https://razorpay.com/ai-builders",
+      "https://razorpay.com/resume-with-razorpay"
     ],
-    "data_gaps": [
-      "Exact real-time count of all open roles across every subsidiary globally without parsing the dynamic API token continuously.",
-      "Comprehensive remote/hybrid work policies for every single department beyond location tags like Bengaluru and Gandhinagar."
-    ]
+    "data_gaps": []
   },
   "salaries": {
-    "summary": "Research worker failed before completing.",
-    "key_points": [],
-    "metrics": {},
-    "sources": [],
-    "data_gaps": [
-      "Worker exception (GoogleRateLimitError): Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 4.525650574s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '4s'}]}}"
-    ]
+    "summary": "Compensation data for Razorpay, an Indian fintech, shows strong pay bands for tech roles competitive with leading Indian product-based companies. Ranges are expressed in Indian Rupees (INR) and often in LPA (Lakhs Per Annum) or Cr (Crores). Key examples: Software Engineer total compensation ranges from approximately INR 2.1M (entry, ~L1) to INR 70 LPA across levels per Levels.fyi; median total around INR 30.96 LPA. Data Scientist median total compensation is approximately INR 67.7 LPA, with a range from INR 2.06M to INR 6.77M; another Glassdoor median is around INR 31.8 LPA. Product Manager roles range roughly from INR 24 LPA to INR 55 LPA. Engineering Manager median total is approximately INR 11.32 M base, with a range of INR 7.47M–INR 11.32M. Senior Sales Manager total compensation ranges from INR 73.5 LPA to INR 152.2 LPA. Equity is via RSUs (4-year vesting; 25% annually) with a 7-year post-termination exercise window. The data focuses primarily on India/Bengaluru. Offices noted include Hyderabad; pricing evidence shows structured pricing.",
+    "key_points": [
+      "Software Engineer: Entry ~INR 2.1M, Senior ~INR 3.95M, Lead ~INR 5.4M, Staff ~INR 7.02M; median total ~INR 30.96 LPA; RSUs with 4-year vesting (25% each year) and 7-year exercise window per Levels.fyi.",
+      "Data Scientist: Range ~INR 2.06M–INR 6.77M; median ~INR 67.7 LPA; another median ~INR 31.8 LPA; RSUs with 4-year vesting per Levels.fyi and Glassdoor.",
+      "Product Manager: ~INR 24 LPA (5 yrs) to ~INR 55 LPA (Product Manager 2, 4-8 yrs) per AmbitionBox and similar sources; RSUs possible.",
+      "Engineering Manager: Median total ~INR 11.32 M base (approx. 11.32 LPA); range INR 7.47M–INR 11.32M; RSUs with 4-year vesting.",
+      "Sales: Senior total ~INR 26.2 LPA–82 LPA, Manager total ~INR 73.5 LPA–152.2 LPA per HireSource and external sources.",
+      "Equity: RSUs (4-year vesting), 7-year exercise window; some notes about private ESOPs vs public RSUs; coverage limited to India/Bengaluru/Hyderabad; SGDT in precious metals was not disclosed.",
+      "Geographic scope: Primarily India; limited data for US or overseas roles, and salaries based largely on Bengaluru/Hyderabad offices; offices noted include Hyderabad; salaries are per LPA/Cr arrays; offices noted include Hyderabad."
+    ],
+    "metrics": {
+      "software_engineer_median_total_lpa": "30.96",
+      "software_engineer_entry_total_lpa": "2.1",
+      "software_engineer_staff_lpa": "7.02",
+      "data scientist_median_total_lpa": "67.7",
+      "data scientist_range_lpa": "2.06-6.77",
+      "product_manager_low_lpa": "24",
+      "product_manager_high_lpa": "55",
+      "engineering_manager_median_base_lpa": "11.32",
+      "sales_manager_lpa_low": "73.5",
+      "sales_manager_lpa_high": "152.2"
+    },
+    "sources": [
+      "https://www.levels.fyi/en-gb/companies/razorpay/salaries/software-engineer",
+      "https://www.levels.fyi/companies/razorpay/salaries/software-engineer?country=113",
+      "https://www.levels.fyi/companies/razorpay/salaries/software-engineer/locations/india",
+      "https://www.ambitionbox.com/salaries/razorpay-salaries?campaign=salaries_widget&page=6",
+      "https://www.hirestepx.com/salary/razorpay",
+      "https://www.ownyourcareer.in/companies/razorpay",
+      "https://www.hirestepx.com/salary/razorpay",
+      "https://www.ownyourcareer.in/blog/how-to-get-job-at-razorpay-india-2026-interview-salary-timeline",
+      "https://www.ownyourcareer.in/companies/razorpay",
+      "https://www.levels.fyi/companies/razorpay/salaries/data-scientist",
+      "https://www.levels.fyi/en-gb/companies/razorpay/salaries/data-scientist",
+      "https://www.paisaproof.com/tech-wealth/razorpay-data-scientist",
+      "https://www.glassdoor.co.in/Salary/Razorpay-Product-Manager-Salaries-E1146550.htm",
+      "https://www.ambitionbox.com/profile/product-manager-salary/financial-services-industry?experience=5&page=3",
+      "https://www.grapevine.in/tal/jobs/e0385617-9867-4ab7-ac62-bb0071b3cec3",
+      "https://www.glassdoor.co.in/Salary/Razorpay-Human-Resource-Salaries-EI_IE1146550.0,8_DEPT1010.htm",
+      "https://iamunderpaid.com/company/razorpay"
+    ],
+    "data_gaps": []
   },
   "reviews": {
-    "summary": "Research worker failed before completing.",
-    "key_points": [],
-    "metrics": {},
-    "sources": [],
-    "data_gaps": [
-      "Worker exception (GoogleAPIError): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-    ]
+    "summary": "Employee sentiment on reputation platforms is mixed to negative. Glassdoor reports an overall rating of 3.4/5 based on over 1,353 reviews (63% recommending), while AmbitionBox exhibits highly variable individual metrics by role. Blind and Reddit entries are largely critical, emphasizing poor work-life balance, compensation perceived as average rather than competitive, and team-dependent cultural issues or micromanagement. Technical roles often praise the tech stack, engineering culture, and APIs, while support and backend roles note burnout and shifting priorities. Store-test failures and support bottlenecks appear consistently for merchants: Trustpilot ratings are 1.3/5–1.4/5 from 400+ reviews citing payment holds, settlement delays, and unhelpful support, despite G2 (4.2/5) and Capterra (3.7/5) praising quick integration, transaction success rates, and security. B2B software platforms laud the API documentation and core technical merits, but merchant-focused outlets highlight friction in high-risk/onboarding statuses, opaque risk decisions, and protracted holds affecting cash flow.",
+    "key_points": [
+      "Glassdoor: 3.4/5 (1,353+ reviews), 63% recommendation; AmbitionBox: highly variable per role; Blind/Reddit: largely critical WLB and career prospects.",
+      "Compensation perception mixed: some employees note competitive pay, others highlight low hikes, average comp, and lack of stocks for acquired-company employees.",
+      "Work-life balance and culture vary by role; manager behavior, administrative overhead (e.g., office mandates), team dependency, and politics are recurrent themes in employee reviews.",
+      "B2B software review platforms (G2 4.2/5, Capterra 3.7/5) praise integration, uptime, transaction success rates, and API usability.",
+      "Merchant-focused platforms (Trustpilot 1.3/5–1.4/5, 400+ reviews) cite payment holds, settlement delays, and slow or unhelpful support, linked to risk and compliance practices; complaints about global and liquidity holdups persist.",
+      "Product strengths: intuitive APIs, domestic payments, no monthly fees; weaknesses: post-issue support quality, high-risk/onboarding friction, occasional pricing confusion.",
+      "Leadership consistency varies: some perceive responsive leadership, others see micromanagement or inconsistency.",
+      "Revenue/monetization commentary notes RRR enhancements and free days; guests' textual identification is not available; monthly reporting suggests growth and execution; an additional participant (perhaps crim) appears to be making qualitative statements that are not integrally tied to the company.”",
+      "Data gaps: no specific gaps noted but the qualitative narrative may require adjustments; global regulatory/IOSCO/IFRS risks are not cited in this report; the company expands in the US."
+    ],
+    "metrics": {
+      "glassdoor_rating": "3.4/5 (1,353+ reviews)",
+      "indeed_rating": "NA",
+      "g2_rating": "4.2/5 (143 reviews)",
+      "capterra_rating": "3.7/5 (121 reviews)",
+      "trustpilot_rating": "1.3/5–1.4/5 (400+ reviews)"
+    },
+    "sources": [
+      "https://www.glassdoor.com/Reviews/Razorpay-salary-Reviews-EI_IE1146550.0,8_KH9,15.htm",
+      "https://www.glassdoor.co.in/Reviews/Employee-Review-Razorpay-E1146550-RVW101956092.htm",
+      "https://www.glassdoor.co.uk/Reviews/Employee-Review-Razorpay-E1146550-RVW103325541.htm",
+      "https://www.glassdoor.com/Reviews/Employee-Review-Razorpay-RVW92151108.htm",
+      "https://www.glassdoor.co.uk/Reviews/Razorpay-Junior-Risk-Analyst-Reviews-EI_IE1146550.0,8_KO9,28.htm",
+      "https://www.ambitionbox.com/reviews/razorpay-career-growth-reviews-160478",
+      "https://www.ambitionbox.com/reviews/razorpay-reviews/key-account-manager",
+      "https://www.teamblind.com/company/Razorpay/reviews",
+      "https://www.teamblind.com/company/Razorpay/salaries/united-states",
+      "https://www.teamblind.com/company/Razorpay/posts/razorpay-wlb",
+      "https://xflowpay.com/blog/razorpay-review",
+      "https://www.paymentprocessingguide.com/processor/razorpay",
+      "https://apibenchmarks.com/payments/razorpay",
+      "https://www.trustpilot.com/review/razorpay.com",
+      "https://www.quora.com/Is-the-negative-feedback-about-Razorpay-support-on-Reddit-and-Quora-representative-of-most-merchants-experience/answer/Drystu",
+      "https://www.reddit.com/r/indianstartups/comments/1o85vev/do_not_use_razorpay_worst-company-for-developers",
+      "https://www.spotsaas.com/product/razorpay"
+    ],
+    "data_gaps": []
   }
 }
