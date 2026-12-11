@@ -34,7 +34,7 @@ async def synthesizer_node(state: ResearchState) -> dict:
                     HumanMessage(content=json.dumps(payload, indent=2)),
                 ]
             ),
-            timeout=60.0,
+            # timeout=60.0,
         )
         return {"dossier": dossier}
     except Exception as exc:

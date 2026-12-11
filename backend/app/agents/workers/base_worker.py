@@ -11,10 +11,8 @@ from app.schemas.dossier import PillarResult
 _LLM_SEMAPHORE = asyncio.Semaphore(3)
 
 async def _paced_invoke(runnable, messages: list[BaseMessage]):
-    async with _LLM_SEMAPHORE:
-        response = await runnable.ainvoke(messages)
-        await asyncio.sleep(1.5)  # smooths out per-minute request bursts
-        return response
+    response = await runnable.ainvoke(messages)
+    return response
 
 async def run_bounded_worker(
     system_prompt: str,
