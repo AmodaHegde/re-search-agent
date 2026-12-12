@@ -5,6 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.routes.research import router as research_router
 from app.services.cache import init_cache_db
+from app.core.config import settings
 
 
 @asynccontextmanager
@@ -20,7 +21,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-    ],
+    ] + ([settings.frontend_url] if settings.frontend_url else []),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

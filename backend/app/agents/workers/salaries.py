@@ -1,6 +1,6 @@
 from app.agents.workers.base_worker import run_bounded_worker
 from app.schemas.graph_state import ResearchState
-from app.tools.search import web_search_tool
+from app.tools.search import create_web_search_tool
 
 SALARIES_PROMPT = """
 You are a compensation analyst.
@@ -24,6 +24,7 @@ async def salaries_worker_node(state: ResearchState) -> dict:
     result = await run_bounded_worker(
         system_prompt=SALARIES_PROMPT,
         user_task=task,
-        tools=[web_search_tool],
+        tools=[create_web_search_tool(state.get("runtime_config"))],
+        runtime_config=state.get("runtime_config"),
     )
     return {"salaries": result}

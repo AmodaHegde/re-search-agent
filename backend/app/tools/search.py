@@ -10,8 +10,14 @@ async def run_tavily_search(
     query: str,
     max_results: int = 5,
     include_domains: list[str] | None = None,
+    runtime_config: dict | None = None,
 ) -> str:
     """Raw async helper usable both inside nodes and as an LLM tool."""
+    api_key = (runtime_config or {}).get("tavily_api_key") or settings.tavily_api_key
+    if not api_key:
+        return "No search results: TAVILY_API_KEY is not configured."
+
+    client = AsyncTavilyClient(api_key=api_key)
     kwargs: dict = {
         "query": query,
         "max_results": max_results,
@@ -20,7 +26,7 @@ async def run_tavily_search(
     if include_domains:
         kwargs["include_domains"] = include_domains
 
-    response = await _tavily.search(**kwargs)
+    response = await client.search(**kwargs)
     results = response.get("results", [])
 
     if not results:
@@ -41,3 +47,16 @@ async def run_tavily_search(
 async def web_search_tool(query: str, max_results: int = 5) -> str:
     """Search the web for factual company information. Returns snippets with source URLs."""
     return await run_tavily_search(query=query, max_results=max_results)
+
+
+def create_web_search_tool(runtime_config: dict | None = None):
+    @tool("web_search")
+    async def web_search(query: str, max_results: int = 5) -> str:
+        """Search the web for factual company information. Returns snippets with source URLs."""
+        return await run_tavily_search(
+            query=query,
+            max_results=max_results,
+            runtime_config=runtime_config,
+        )
+
+    return web_search

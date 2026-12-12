@@ -80,6 +80,7 @@ ANTHROPIC_API_KEY=
 AWS_ACCESS_KEY_ID=
 AWS_SECRET_ACCESS_KEY=
 AWS_DEFAULT_REGION=us-east-1
+FRONTEND_URL=https://your-frontend.example.com
 
 # Search and crawler providers
 TAVILY_API_KEY=
@@ -95,6 +96,14 @@ MAX_SCRAPED_CHARS=12000
 ```
 
 All keys are optional in Pydantic settings by default, but enabling a provider without its required credentials may cause a research step to fail. Keep `.env` private and never commit API credentials.
+
+For open-source deployments, API credentials can also be entered in the frontend under **API Settings**. Browser values are kept in `sessionStorage` for the current tab and are sent only to the configured backend for each search. For a separate frontend deployment, copy `frontend/.env.example` to `frontend/.env.local` and set:
+
+```dotenv
+VITE_API_BASE_URL=https://your-backend.example.com
+```
+
+Do not place provider secrets in `VITE_*` variables: Vite exposes those values to every visitor. Use the runtime settings panel or server-side environment variables for credentials, and serve both services over HTTPS.
 
 ## Installation
 

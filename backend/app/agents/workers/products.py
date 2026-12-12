@@ -1,7 +1,7 @@
 from app.agents.workers.base_worker import run_bounded_worker
 from app.schemas.graph_state import ResearchState
-from app.tools.crawler import scrape_webpage_tool
-from app.tools.search import web_search_tool
+from app.tools.crawler import create_scrape_webpage_tool
+from app.tools.search import create_web_search_tool
 
 PRODUCTS_PROMPT = """
 You are a product and market analyst.
@@ -27,6 +27,10 @@ async def products_worker_node(state: ResearchState) -> dict:
     result = await run_bounded_worker(
         system_prompt=PRODUCTS_PROMPT,
         user_task=task,
-        tools=[web_search_tool, scrape_webpage_tool],
+        tools=[
+            create_web_search_tool(state.get("runtime_config")),
+            create_scrape_webpage_tool(state.get("runtime_config")),
+        ],
+        runtime_config=state.get("runtime_config"),
     )
     return {"products_and_services": result}

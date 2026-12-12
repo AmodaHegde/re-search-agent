@@ -19,12 +19,13 @@ async def run_bounded_worker(
     user_task: str,
     tools: Sequence[BaseTool],
     max_steps: int | None = None,
+    runtime_config: dict | None = None,
 ) -> PillarResult:
     """
     Executes a bounded tool-calling loop and compiles findings into a strict PillarResult.
     """
-    steps = max_steps or settings.max_worker_steps
-    llm = get_worker_llm()
+    steps = max_steps or (runtime_config or {}).get("max_worker_steps") or settings.max_worker_steps
+    llm = get_worker_llm(runtime_config)
     llm_with_tools = llm.bind_tools(tools)
     tool_map = {t.name: t for t in tools}
 

@@ -1,3 +1,4 @@
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -11,11 +12,15 @@ class Settings(BaseSettings):
     # Tool Keys
     tavily_api_key: str = ""
     firecrawl_api_key: str = ""
+    frontend_url: str = ""
 
     #AWS Stuff
     aws_access_key_id: str | None = None
     aws_secret_access_key: str | None = None
-    aws_region: str = "us-east-1"
+    aws_region: str = Field(
+        default="us-east-1",
+        validation_alias=AliasChoices("AWS_REGION", "AWS_DEFAULT_REGION"),
+    )
 
     # Model Routing (fast/cheap for workers, stronger for synthesis)
     worker_model: str = "zai.glm-4.7-flash"

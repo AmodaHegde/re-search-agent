@@ -26,7 +26,7 @@ async def synthesizer_node(state: ResearchState) -> dict:
     }
 
     try:
-        structured_llm = get_synthesizer_llm().with_structured_output(CompanyDossier)
+        structured_llm = get_synthesizer_llm(state.get("runtime_config")).with_structured_output(CompanyDossier)
         dossier: CompanyDossier = await asyncio.wait_for(
             structured_llm.ainvoke(
                 [

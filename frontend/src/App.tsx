@@ -7,9 +7,11 @@ import {
   Loader2,
   RefreshCw,
   Search,
+  Settings,
 } from "lucide-react";
 import { useResearchStream } from "./hooks/useResearchStream";
 import type { CompanyDossier, PillarResult } from "./types/dossier";
+import { DEFAULT_RUNTIME_CONFIG, type RuntimeConfig } from "./types/runtimeConfig";
 
 const WORKER_STEPS = [
   { id: "resolve_entity", label: "Entity Resolution" },
@@ -37,6 +39,15 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [refresh, setRefresh] = useState(false);
   const [activeTab, setActiveTab] = useState<PillarKey>("history_and_details");
+  const [showSettings, setShowSettings] = useState(false);
+  const [runtimeConfig, setRuntimeConfig] = useState<RuntimeConfig>(() => {
+    try {
+      const saved = sessionStorage.getItem("re-search-runtime-config");
+      return saved ? { ...DEFAULT_RUNTIME_CONFIG, ...JSON.parse(saved) } : DEFAULT_RUNTIME_CONFIG;
+    } catch {
+      return DEFAULT_RUNTIME_CONFIG;
+    }
+  });
 
   const {
     status,
@@ -52,7 +63,21 @@ export default function App() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!query.trim() || status === "streaming") return;
-    startResearch(query, refresh);
+    startResearch(query, refresh, runtimeConfig);
+  };
+
+  const updateConfig = (key: keyof RuntimeConfig, value: string | number) => {
+    setRuntimeConfig((previous) => ({ ...previous, [key]: value }));
+  };
+
+  const saveSettings = () => {
+    sessionStorage.setItem("re-search-runtime-config", JSON.stringify(runtimeConfig));
+    setShowSettings(false);
+  };
+
+  const clearSettings = () => {
+    sessionStorage.removeItem("re-search-runtime-config");
+    setRuntimeConfig(DEFAULT_RUNTIME_CONFIG);
   };
 
   const activePillar: PillarResult | null = dossier ? dossier[activeTab] : null;
@@ -62,13 +87,81 @@ export default function App() {
       <div className="mx-auto max-w-5xl px-4 py-10">
         {/* Header */}
         <header className="mb-8">
-          <h1 className="text-3xl font-bold tracking-tight text-white">
-            Company Profile Research Agent
-          </h1>
-          <p className="mt-1 text-sm text-slate-400">
-            Parallel multi-agent dossier builder with live citations and gap tracking
-          </p>
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <h1 className="text-3xl font-bold tracking-tight text-white">
+                Company Profile Research Agent
+              </h1>
+            </div>
+            <button
+              type="button"
+              onClick={() => setShowSettings((visible) => !visible)}
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900 px-3.5 py-2.5 text-sm text-slate-300 hover:border-indigo-500"
+            >
+              <Settings className="h-4 w-4" />
+              API Settings
+            </button>
+          </div>
         </header>
+
+        {showSettings && (
+          <section className="mb-8 rounded-2xl border border-slate-800 bg-slate-900 p-5">
+            <div className="mb-4">
+              <h2 className="font-semibold text-white">Runtime environment</h2>
+            </div>
+
+            <div className="grid gap-4 md:grid-cols-2">
+              {[
+                ["googleApiKey", "Google API Key", "password"],
+                ["tavilyApiKey", "Tavily API Key", "password"],
+                ["firecrawlApiKey", "Firecrawl API Key", "password"],
+                ["awsAccessKeyId", "AWS Access Key ID", "password"],
+                ["awsSecretAccessKey", "AWS Secret Access Key", "password"],
+                ["awsRegion", "AWS Region", "text"],
+                ["workerModel", "Worker Model", "text"],
+                ["synthesizerModel", "Synthesizer Model", "text"],
+              ].map(([key, label, type]) => (
+                <label key={key} className="text-xs font-medium text-slate-400">
+                  {label}
+                  <input
+                    type={type}
+                    value={runtimeConfig[key as keyof RuntimeConfig]}
+                    onChange={(event) => updateConfig(key as keyof RuntimeConfig, event.target.value)}
+                    className="mt-1.5 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2.5 text-sm text-slate-100 outline-none focus:border-indigo-500"
+                  />
+                </label>
+              ))}
+              <label className="text-xs font-medium text-slate-400">
+                Maximum Worker Steps
+                <input
+                  type="number"
+                  min={1}
+                  max={20}
+                  value={runtimeConfig.maxWorkerSteps}
+                  onChange={(event) => updateConfig("maxWorkerSteps", Number(event.target.value))}
+                  className="mt-1.5 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2.5 text-sm text-slate-100 outline-none focus:border-indigo-500"
+                />
+              </label>
+            </div>
+
+            <div className="mt-5 flex justify-end gap-2">
+              <button
+                type="button"
+                onClick={clearSettings}
+                className="rounded-lg px-4 py-2 text-sm text-slate-400 hover:text-white"
+              >
+                Clear
+              </button>
+              <button
+                type="button"
+                onClick={saveSettings}
+                className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500"
+              >
+                Save for this tab
+              </button>
+            </div>
+          </section>
+        )}
 
         {/* Search Form */}
         <form onSubmit={handleSubmit} className="mb-8 flex flex-col gap-3 sm:flex-row">

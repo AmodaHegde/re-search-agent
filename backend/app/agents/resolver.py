@@ -21,12 +21,14 @@ Rely strictly on the provided search results. Never fabricate a domain or ticker
 
 async def resolve_entity_node(state: ResearchState) -> dict:
     raw_query = state["raw_query"]
+    runtime_config = state.get("runtime_config")
     search_context = await run_tavily_search(
         query=f"{raw_query} official website headquarters parent company",
         max_results=5,
+        runtime_config=runtime_config,
     )
 
-    structured_llm = get_worker_llm().with_structured_output(CompanyIdentity)
+    structured_llm = get_worker_llm(runtime_config).with_structured_output(CompanyIdentity)
     identity: CompanyIdentity = await structured_llm.ainvoke(
         [
             SystemMessage(content=RESOLVER_SYSTEM_PROMPT),
