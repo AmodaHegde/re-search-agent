@@ -107,7 +107,7 @@ export default function App() {
         {showSettings && (
           <section className="mb-8 rounded-2xl border border-slate-800 bg-slate-900 p-5">
             <div className="mb-4">
-              <h2 className="font-semibold text-white">Runtime environment</h2>
+              <h2 className="font-semibold text-white">Runtime environment</h2>   
             </div>
 
             <div className="grid gap-4 md:grid-cols-2">

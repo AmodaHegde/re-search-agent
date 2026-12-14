@@ -17,6 +17,8 @@ The React frontend streams work from a FastAPI backend. The backend resolves a c
 - Structured dossiers with identity, summaries, citations, and information gaps
 - SQLite caching for faster repeat searches
 - Optional forced refresh to bypass cached research
+- Browser-side runtime API settings for open-source deployments
+- Configurable worker/synthesizer models and worker step limits
 - Standalone CLI mode for generating a dossier JSON file
 
 ## Tech Stack
@@ -105,6 +107,10 @@ VITE_API_BASE_URL=https://your-backend.example.com
 
 Do not place provider secrets in `VITE_*` variables: Vite exposes those values to every visitor. Use the runtime settings panel or server-side environment variables for credentials, and serve both services over HTTPS.
 
+The **API Settings** panel supports Google API, Tavily, Firecrawl, AWS credentials and region, worker and synthesizer model names, and the maximum number of worker steps. Runtime values override matching server-side settings for that search. Use **Save for this tab** to persist them in `sessionStorage`, or **Clear** to restore the defaults.
+
+For a separately hosted frontend, add its origin to `FRONTEND_URL` in `backend/.env` so the backend CORS policy allows the deployment.
+
 ## Installation
 
 ### Backend
@@ -159,7 +165,28 @@ Without an argument, the CLI defaults to researching `Stripe`. The result is sav
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | `GET` | `/api/health` | Backend health check |
-| `GET` | `/api/research/stream?company=Razorpay&refresh=false` | Stream research progress and the completed dossier |
+| `GET` | `/api/research/stream?company=Razorpay&refresh=false` | Stream research progress using server-side settings |
+| `POST` | `/api/research/stream` | Stream research progress with optional per-request runtime settings |
+
+A `POST /api/research/stream` request accepts JSON in this shape:
+
+```json
+{
+  "company": "Razorpay",
+  "refresh": false,
+  "config": {
+    "google_api_key": "",
+    "tavily_api_key": "",
+    "firecrawl_api_key": "",
+    "aws_access_key_id": "",
+    "aws_secret_access_key": "",
+    "aws_region": "us-east-1",
+    "worker_model": "zai.glm-4.7-flash",
+    "synthesizer_model": "zai.glm-4.7-flash",
+    "max_worker_steps": 4
+  }
+}
+```
 
 The research stream emits these Server-Sent Event types:
 
