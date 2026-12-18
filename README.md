@@ -2,6 +2,8 @@
 
 A full-stack, multi-agent company research application that builds structured research dossiers with live progress updates and cited sources.
 
+Built as a tool which shall be integrated with the broader campus placement portal for Manipal School of Information Sciences.
+
 The React frontend streams work from a FastAPI backend. The backend resolves a company identity, runs parallel research workers, synthesizes the results, and caches completed dossiers in SQLite.
 
 ## Features
@@ -18,7 +20,6 @@ The React frontend streams work from a FastAPI backend. The backend resolves a c
 - SQLite caching for faster repeat searches
 - Optional forced refresh to bypass cached research
 - Browser-side runtime API settings for open-source deployments
-- Configurable worker/synthesizer models and worker step limits
 - Standalone CLI mode for generating a dossier JSON file
 
 ## Tech Stack
@@ -38,27 +39,7 @@ The React frontend streams work from a FastAPI backend. The backend resolves a c
 - LangGraph and LangChain
 - Pydantic
 - SQLite through `aiosqlite`
-- Tavily and Firecrawl integrations
-
-## Project Structure
-
-```text
-ag-search/
-├── backend/
-│   ├── app/
-│   │   ├── agents/       # LangGraph graph, workers, resolver, synthesizer
-│   │   ├── api/          # FastAPI routes
-│   │   ├── core/         # Application settings
-│   │   ├── schemas/      # Dossier and graph state models
-│   │   ├── services/     # SQLite cache
-│   │   └── tools/        # Search and crawler integrations
-│   ├── run_local.py      # Standalone CLI entry point
-│   └── pyproject.toml
-└── frontend/
-    ├── src/
-    ├── package.json
-    └── vite.config.ts
-```
+- Tavily and Firecrawl integrations for websearch and webcrawling
 
 ## Prerequisites
 
@@ -67,7 +48,7 @@ ag-search/
 - Node.js 20 or newer
 - npm
 
-At least one configured LLM provider is required. The backend also supports search and crawling providers depending on the research data you want to collect.
+At least one configured LLM provider is required.
 
 ## Configuration
 
@@ -104,12 +85,6 @@ For open-source deployments, API credentials can also be entered in the frontend
 ```dotenv
 VITE_API_BASE_URL=https://your-backend.example.com
 ```
-
-Do not place provider secrets in `VITE_*` variables: Vite exposes those values to every visitor. Use the runtime settings panel or server-side environment variables for credentials, and serve both services over HTTPS.
-
-The **API Settings** panel supports Google API, Tavily, Firecrawl, AWS credentials and region, worker and synthesizer model names, and the maximum number of worker steps. Runtime values override matching server-side settings for that search. Use **Save for this tab** to persist them in `sessionStorage`, or **Clear** to restore the defaults.
-
-For a separately hosted frontend, add its origin to `FRONTEND_URL` in `backend/.env` so the backend CORS policy allows the deployment.
 
 ## Installation
 
@@ -162,11 +137,11 @@ Without an argument, the CLI defaults to researching `Stripe`. The result is sav
 
 ## API
 
-| Method | Endpoint | Description |
+|  |  |  |
 | --- | --- | --- |
-| `GET` | `/api/health` | Backend health check |
-| `GET` | `/api/research/stream?company=Razorpay&refresh=false` | Stream research progress using server-side settings |
-| `POST` | `/api/research/stream` | Stream research progress with optional per-request runtime settings |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 A `POST /api/research/stream` request accepts JSON in this shape:
 
